@@ -1,3 +1,11 @@
+- [Starting the Server](#starting-the-server)
+    - [Funnel Config](#funnel-config)
+- [Submitting Tasks](#submitting-tasks)
+    - [Parallel](#parallel)
+    - [Sequential](#sequential)
+- [Listing Tasks](#listing-tasks)
+- [Environment](#environment)
+
 # Starting the Server
 
 ```
@@ -41,7 +49,7 @@ MongoDB:
   Password: "foobar"
 ```
 
-# Submitting Jobs
+# Submitting Tasks
 
 **hello-world.json:**
 ```json
@@ -113,8 +121,35 @@ for i in {0..10000}; do
 done
 ```
 
+# Listing Tasks
+
+> Note: Funnel's default [max page count](https://github.com/ohsu-comp-bio/funnel/blob/master/tes/utils.go#L172-L175) is set to 2048.
+
+```sh
+➜  time funnel task list --tag group=parallel --page-size 10000
+{
+  "tasks": [
+    <Parallel Tasks>
+  ]
+}
+real    0m0.355s
+user    0m0.136s
+sys     0m0.037s
+
+➜  time funnel task list --tag group=sequential --page-size 10000
+{
+  "tasks": [
+    <Sequential Tasks>
+  ]
+}
+real    0m0.389s
+user    0m0.104s
+sys     0m0.061s
+```
+
 # Environment
 
 - OS: Ubuntu 22.04.4 LTS
 - RAM: 8GB
 - CPU: 4
+- Host: OpenStack
