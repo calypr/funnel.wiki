@@ -1,12 +1,4 @@
-- [Starting the Server](#starting-the-server)
-    - [Funnel Config](#funnel-config)
-- [Submitting Tasks](#submitting-tasks)
-    - [Parallel](#parallel)
-    - [Sequential](#sequential)
-- [Listing Tasks](#listing-tasks)
-- [Environment](#environment)
-
-# Starting the Server
+# Starting Funnel Server
 
 ```
 funnel server run --config funnel.config.yaml
