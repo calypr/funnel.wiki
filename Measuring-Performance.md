@@ -85,7 +85,7 @@ sys     2m24.520s
 # Generate a sequence of numbers from 0 to 10000
 # Use xargs to run the funnel command in parallel
 seq 0 10000 |
-xargs -n 1 -P 0 -I {} sh -c 'echo "Submitting job {}"; funnel task create hello-world.json > /dev/null'
+xargs -n 1 -P 0 -I {} sh -c 'echo "Submitting job {}"; funnel task create hello-world.json'
 ```
 
 ## Sequential
