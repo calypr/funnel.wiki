@@ -73,7 +73,7 @@ cnsekfj5hk26ahebe6b0
 Submitting job 10000
 cnsekfj5hk26ahebe6g0
 
-real    4m2.468s
+real    4m2.468s    <--- ~245 seconds
 user    6m16.147s
 sys     2m24.520s
 ```
@@ -98,7 +98,7 @@ Submitting job 9998: cnsefr35hk26aheb9a6g
 Submitting job 9999: cnsefrb5hk26aheb9a70
 Submitting job 10000: cnsefrb5hk26aheb9a7g
 
-real    7m56.409s
+real    7m56.409s    <--- ~480 seconds
 user    4m49.456s
 sys     2m15.923s
 ```
